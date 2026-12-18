@@ -1,10 +1,8 @@
 # Scalpel and Brush
 
-Research code and paper materials for **“Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent.”**
+Research code accompanying **“Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent.”**
 
 The study asks a single LLM agent to modify `Qwen2.5-Math-1.5B-Instruct` in three ways: sparse targeted weight editing (the *brush*), structured MLP-neuron pruning (the *scalpel*), and layer removal followed by repair. Experiments cover synthetic ordinary differential equation solving and seven-class emotion classification on GoEmotions.
-
-![Agent workflow](article/fig/agent_scheme_en.png)
 
 ## Repository contents
 
@@ -15,8 +13,6 @@ The study asks a single LLM agent to modify `Qwen2.5-Math-1.5B-Instruct` in thre
 - `eval_prune.py` — evaluates MLP-neuron pruning masks.
 - `eval_layers.py` — evaluates layer removal and optional repair.
 - `eval_cls_edit.py` — evaluates edits on the classification task.
-- `article/article_en.md` — English manuscript source.
-- `article/fig/` — paper figures and their source scripts.
 
 Model checkpoints, datasets, generated results, agent logs, candidate edits, and intermediate artifacts are not distributed in this repository.
 
@@ -73,11 +69,7 @@ These entry points evaluate prepared candidates; they do not by themselves repro
 
 ## Reproducibility scope
 
-This release provides the research code, English manuscript source, and publication figures. It does not provide a turnkey reproduction package because the model, data splits, experiment logs, and generated artifacts are not bundled. The manuscript documents the experimental protocol, controls, evaluation budget, and reported results.
-
-## Paper
-
-The English manuscript is available at [`article/article_en.md`](article/article_en.md). Figure sources are in [`article/fig/`](article/fig/).
+This release provides the research code. It does not provide a turnkey reproduction package because the model, data splits, experiment logs, generated artifacts, manuscript, and publication figures are not bundled. The paper documents the experimental protocol, controls, evaluation budget, and reported results.
 
 ## Citation
 
