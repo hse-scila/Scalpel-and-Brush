@@ -1,0 +1,13 @@
+# Core research/evaluation dependencies. Install a CUDA-compatible PyTorch build separately.
+torch
+transformers
+safetensors
+pandas
+numpy
+
+# Used by selected analysis and manuscript-generation scripts; install as needed.
+scipy
+scikit-learn
+sympy
+matplotlib
+nltk

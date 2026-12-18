@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.ipynb_checkpoints/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model checkpoints and downloaded model repositories
+models/
+**/models/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.gguf
+
+# Datasets and generated data
+/data/
+/data_cls/
+/data_norm/
+**/data/
+**/data_cls/
+**/data_norm/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.arrow
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.xlsx
+
+# Local runs, outputs, logs, and archived exploration
+/runs/
+/ours/
+/ode_ws/
+/second_model_ws/
+/scalpel_cls_ws/
+/tools/home.ps1
+/wsp_agent.ps1
+/archive/
+**/archive/
+**/runs/
+**/work/
+**/home_results/
+**/edits/
+**/prunes/
+**/cache/
+**/.cache/
+**/logs/
+*.log
+exitcode.txt
+
+# Agent runtime products; keep task specifications only
+/agent/
+
+# Manuscript drafts and generated exports; keep canonical sources and figures
+/article/*
+!/article/
+!/article/article_en.md
+!/article/fig/
+/article/fig/*
+!/article/fig/*.py
+!/article/fig/*.png
+!/article/fig/*.pdf
+
+# Generated publication files and backups
+*.docx
+*.docx.*
+*.pdf
+!/article/fig/*.pdf
+*.bak
+*.bak-*
+*.tmp
+
+
+
+
