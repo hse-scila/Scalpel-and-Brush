@@ -14,8 +14,6 @@ The study asks a single LLM agent to modify `Qwen2.5-Math-1.5B-Instruct` in thre
 - `eval_layers.py` — evaluates layer removal and optional repair.
 - `eval_cls_edit.py` — evaluates edits on the classification task.
 
-Model checkpoints, datasets, generated results, agent logs, candidate edits, and intermediate artifacts are not distributed in this repository.
-
 ## Installation
 
 Python 3.10 or later is recommended. Create a virtual environment, install a PyTorch build compatible with your CUDA version, and then install the remaining dependencies:
@@ -35,21 +33,9 @@ pip install -r requirements.txt
 
 The dependency file is intentionally unpinned because the original experiments used a local research environment. Exact package versions, hardware, and decoding settings can affect numerical results.
 
-## Required local files
-
-The scripts expect files that are not included here:
-
-- `models/Qwen2.5-Math-1.5B-Instruct/` — model and tokenizer files obtained from the model publisher under its license and access conditions.
-- `data_norm/` — normalized ODE data, including the development split used by the main evaluator.
-- `data_cls/` — emotion-classification data and split files.
-- `runs/` — baseline summaries and evaluation logs used by some evaluators.
-- `agent/edits/` and `agent/prunes/` — candidate edits and pruning masks produced during experiments.
-
-Some analysis scripts also expect experiment-specific inputs in local `archive/`, `ours/`, or related directories. These paths are excluded by `.gitignore`. Review a script's module docstring and path constants before running it. Do not commit private data, credentials, licensed model files, or generated checkpoints.
-
 ## Running the evaluators
 
-Run commands from the repository root after placing the required local inputs at the paths above. For example:
+Run commands from the repository root. For example:
 
 ```bash
 python eval_edit.py agent/edits/<edit-file>.safetensors --note "description of the hypothesis"
@@ -64,12 +50,6 @@ python eval_edit.py --help
 python eval_prune.py --help
 python eval_layers.py --help
 ```
-
-These entry points evaluate prepared candidates; they do not by themselves reproduce the complete agent trajectory or every table in the paper.
-
-## Reproducibility scope
-
-This release provides the research code. It does not provide a turnkey reproduction package because the model, data splits, experiment logs, generated artifacts, manuscript, and publication figures are not bundled. The paper documents the experimental protocol, controls, evaluation budget, and reported results.
 
 ## Citation
 
